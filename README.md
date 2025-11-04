@@ -9,9 +9,6 @@ How to run:
 - Easiest: open `index.html` in a browser (double-click) — some browsers restrict local file audio/requests but this game is static and should work.
 - Recommended: run a local server and open http://localhost:8000
 
-  # from PowerShell (in project folder)
-  Set-Location -Path "c:\Users\J\Desktop\Game"; python -m http.server 8000
-
 Controls:
 - Keyboard: Arrow Left / Arrow Right or A / D to move the paddle. Press Space to Pause/Resume.
 - Mouse: move over the canvas to move the paddle.
