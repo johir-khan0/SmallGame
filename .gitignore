@@ -1,0 +1,21 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Editor
+.vscode/
+*.swp
+
+# Logs
+npm-debug.log*
+*.log
+
+# Local environment
+.env

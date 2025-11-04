@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Catch the Falling Stars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catch the Falling Stars</h1>
+  <div id="hud">
+    <span id="score">Score: 0</span>
+    <span id="lives">Lives: 3</span>
+    <span id="highscore">High: 0</span>
+  </div>
+  <canvas id="game" width="480" height="640"></canvas>
+  <div id="controls">
+    <button id="start">Start</button>
+    <button id="pause" style="display:none">Pause</button>
+    <button id="soundToggle" style="display:none">Sound: On</button>
+    <button id="restart" style="display:none">Restart</button>
+  </div>
+  <div id="overlays"></div>
+  <script src="game.js"></script>
+</body>
+</html>
